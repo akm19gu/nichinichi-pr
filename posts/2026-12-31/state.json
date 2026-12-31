@@ -1,5 +1,7 @@
 {
   "date": "2026-12-31",
-  "status": "submitting",
+  "status": "scheduled",
+  "postId": "6b35c6db2d966fc1e3f69c20",
+  "dueAt": "2026-12-31T03:12:06.989Z",
   "imageUrl": "https://raw.githubusercontent.com/akm19gu/nichinichi-pr/8b4b4f93f413da4aae8da5825ab09e6543fa6078/posts/2026-12-31/column.png"
 }
